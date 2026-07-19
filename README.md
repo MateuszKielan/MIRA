@@ -1,11 +1,9 @@
 # Mira
 
 A localhost web UI for authoring and running **XPML** — the YAML-based
-*XML → RDF mapping language* (as implemented in
-[a2aToPico](https://github.com/MateuszKielan/a2aToPico)).
+*XML → RDF mapping language*.
 
-Mira is **self-contained**: the conversion pipeline is bundled under
-`pipeline/`, so there is nothing external to point it at — just install the
+Mira is **self-contained**: — just install the
 dependencies and run.
 
 Mira gives you three [Monaco](https://microsoft.github.io/monaco-editor/)
@@ -60,13 +58,3 @@ python app.py
 
 Then open <http://127.0.0.1:5000>. The editors seed themselves with the
 example mapping and sample XML, so you can hit **Run** immediately.
-
-## How a run works
-
-1. The browser POSTs the mapping text + XML text to `/api/run`.
-2. `xpml_runner` writes the mapping into a temp working dir alongside the
-   sidecar modules from `examples/modules/` (`namespaces.yaml`, `genders.yaml`,
-   `roles.yaml`, …) so modular references resolve, then calls `load_mapping`.
-3. The XML is parsed (`extract_records` → `build_tree`) and converted
-   (`convert_to_pico`).
-4. The serialized RDF graph comes back and is shown in the output editor.
