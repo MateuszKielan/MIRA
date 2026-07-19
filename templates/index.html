@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mira — XPML Editor</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+  <header class="toolbar">
+    <div class="brand">
+      <span class="logo">◆</span>
+      <span class="title">Mira</span>
+      <span class="subtitle">XPML mapping editor &amp; runner</span>
+    </div>
+    <div class="controls">
+      <label class="field">
+        <span>set</span>
+        <input id="set-name" type="text" value="dataset" spellcheck="false" />
+      </label>
+      <label class="field">
+        <span>format</span>
+        <select id="output-format">
+          <option value="turtle">Turtle</option>
+          <option value="nt">N-Triples</option>
+          <option value="xml">RDF/XML</option>
+          <option value="json-ld">JSON-LD</option>
+        </select>
+      </label>
+      <button id="load-example" class="btn ghost">Load example</button>
+      <button id="run" class="btn primary">▶ Run</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="pane" id="pane-mapping">
+      <div class="pane-head">mapping.xpml</div>
+      <div class="editor" id="editor-mapping"></div>
+    </section>
+
+    <div class="rail">
+      <section class="pane" id="pane-xml">
+        <div class="pane-head">input.xml</div>
+        <div class="editor" id="editor-xml"></div>
+      </section>
+      <section class="pane" id="pane-output">
+        <div class="pane-head">
+          <span>output</span>
+          <span id="status" class="status"></span>
+        </div>
+        <div class="editor" id="editor-output"></div>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    window.MONACO_VS = "https://cdnjs.cloudflare.com/ajax/libs/monaco-editor/0.52.2/min/vs";
+  </script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/monaco-editor/0.52.2/min/vs/loader.min.js"></script>
+  <script src="{{ url_for('static', filename='js/xpml-language.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

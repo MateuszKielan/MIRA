@@ -1,0 +1,4 @@
+- target: "Man"
+  match: "sdo:Male"
+- target: "Vrouw"
+  match: "sdo:Female"

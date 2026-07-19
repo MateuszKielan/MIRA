@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+  <responseDate>2026-06-23T12:00:27Z</responseDate>
+  <request verb="ListRecords" metadataPrefix="a2a" set="bs_h">https://webservices8.memorix.nl/a2a/069eee87-2ebf-49f2-99be-5301fccdaa66/</request>
+  <ListRecords>
+    <record>
+      <header>
+        <identifier>001cc13a-7159-028d-aaa6-d9c87110a8ad</identifier>
+        <datestamp>2025-12-17T09:22:45Z</datestamp>
+      </header>
+      <metadata>
+        <a2a:A2A xmlns:a2a="http://Mindbus.nl/A2A" Version="1.7">
+          <a2a:Person pid="Person:b090842f-0006-cd6a-68b4-89008451873d">
+            <a2a:PersonName>
+              <a2a:PersonNameFirstName>Pieter</a2a:PersonNameFirstName>
+              <a2a:PersonNameLastName>Mes</a2a:PersonNameLastName>
+            </a2a:PersonName>
+            <a2a:Gender>Onbekend</a2a:Gender>
+            <a2a:Age>
+              <a2a:PersonAgeLiteral/>
+            </a2a:Age>
+            <a2a:Profession>Schilder</a2a:Profession>
+          </a2a:Person>
+          <a2a:Person pid="Person:a4ceda57-bb82-1fed-0154-7e6efc4c8db7">
+            <a2a:PersonName>
+              <a2a:PersonNameFirstName>Ernest John</a2a:PersonNameFirstName>
+              <a2a:PersonNameLastName>Moseley</a2a:PersonNameLastName>
+            </a2a:PersonName>
+            <a2a:Gender>Onbekend</a2a:Gender>
+            <a2a:Age>
+              <a2a:PersonAgeLiteral/>
+            </a2a:Age>
+            <a2a:Profession>Machinist G.H.R.</a2a:Profession>
+            <a2a:PersonRemark Key="diversen">
+              <a2a:Value>De vader van de bruid woont elders.</a2a:Value>
+            </a2a:PersonRemark>
+          </a2a:Person>
+          <a2a:Person pid="Person:be5d987c-9599-f859-4405-c0d292d17212">
+            <a2a:PersonName>
+              <a2a:PersonNameFirstName>Willem</a2a:PersonNameFirstName>
+              <a2a:PersonNameLastName>Mes</a2a:PersonNameLastName>
+            </a2a:PersonName>
+            <a2a:Gender>Onbekend</a2a:Gender>
+            <a2a:Age>
+              <a2a:PersonAgeLiteral>23</a2a:PersonAgeLiteral>
+            </a2a:Age>
+            <a2a:BirthPlace>
+              <a2a:Place>####</a2a:Place>
+            </a2a:BirthPlace>
+            <a2a:Profession>Soldaat Koninklijke Nederlandsche Brigade Prinses Irene</a2a:Profession>
+            <a2a:PersonRemark Key="diversen">
+              <a2a:Value>De bruidegom woont elders.</a2a:Value>
+            </a2a:PersonRemark>
+          </a2a:Person>
+          <a2a:Person pid="Person:95bdd35c-216f-2b9c-c658-c5e47dd89f13">
+            <a2a:PersonName>
+              <a2a:PersonNameFirstName>####</a2a:PersonNameFirstName>
+              <a2a:PersonNameLastName>####</a2a:PersonNameLastName>
+            </a2a:PersonName>
+            <a2a:Gender>Onbekend</a2a:Gender>
+            <a2a:Age>
+              <a2a:PersonAgeLiteral/>
+            </a2a:Age>
+            <a2a:Profession/>
+          </a2a:Person>
+          <a2a:Person pid="Person:45b445e4-284a-0a38-55fa-83afd473c07a">
+            <a2a:PersonName>
+              <a2a:PersonNameFirstName>####</a2a:PersonNameFirstName>
+              <a2a:PersonNameLastName>####</a2a:PersonNameLastName>
+            </a2a:PersonName>
+            <a2a:Gender>Onbekend</a2a:Gender>
+            <a2a:Age>
+              <a2a:PersonAgeLiteral/>
+            </a2a:Age>
+            <a2a:Profession/>
+          </a2a:Person>
+          <a2a:Person pid="Person:41a0fc12-5ed9-2820-ed3d-a48e34ecb6f5">
+            <a2a:PersonName>
+              <a2a:PersonNameFirstName>Kathleen Mary</a2a:PersonNameFirstName>
+              <a2a:PersonNameLastName>Moseley</a2a:PersonNameLastName>
+            </a2a:PersonName>
+            <a2a:Gender>Onbekend</a2a:Gender>
+            <a2a:Age>
+              <a2a:PersonAgeLiteral>21</a2a:PersonAgeLiteral>
+            </a2a:Age>
+            <a2a:BirthPlace>
+              <a2a:Place>####</a2a:Place>
+            </a2a:BirthPlace>
+            <a2a:Profession/>
+            <a2a:PersonRemark Key="diversen">
+              <a2a:Value>De bruid woont elders.</a2a:Value>
+            </a2a:PersonRemark>
+          </a2a:Person>
+          <a2a:Event eid="Event1">
+            <a2a:EventType>Huwelijk</a2a:EventType>
+            <a2a:EventDate>
+              <a2a:Year>1946</a2a:Year>
+              <a2a:Month>1</a2a:Month>
+              <a2a:Day>2</a2a:Day>
+            </a2a:EventDate>
+            <a2a:EventPlace>
+              <a2a:Place>Krimpen aan den IJssel</a2a:Place>
+            </a2a:EventPlace>
+          </a2a:Event>
+          <a2a:RelationEP>
+            <a2a:PersonKeyRef>Person:b090842f-0006-cd6a-68b4-89008451873d</a2a:PersonKeyRef>
+            <a2a:EventKeyRef>Event1</a2a:EventKeyRef>
+            <a2a:RelationType>Vader van de bruidegom</a2a:RelationType>
+          </a2a:RelationEP>
+          <a2a:RelationEP>
+            <a2a:PersonKeyRef>Person:a4ceda57-bb82-1fed-0154-7e6efc4c8db7</a2a:PersonKeyRef>
+            <a2a:EventKeyRef>Event1</a2a:EventKeyRef>
+            <a2a:RelationType>Vader van de bruid</a2a:RelationType>
+          </a2a:RelationEP>
+          <a2a:RelationEP>
+            <a2a:PersonKeyRef>Person:be5d987c-9599-f859-4405-c0d292d17212</a2a:PersonKeyRef>
+            <a2a:EventKeyRef>Event1</a2a:EventKeyRef>
+            <a2a:RelationType>Bruidegom</a2a:RelationType>
+          </a2a:RelationEP>
+          <a2a:RelationEP>
+            <a2a:PersonKeyRef>Person:95bdd35c-216f-2b9c-c658-c5e47dd89f13</a2a:PersonKeyRef>
+            <a2a:EventKeyRef>Event1</a2a:EventKeyRef>
+            <a2a:RelationType>Moeder van de bruid</a2a:RelationType>
+          </a2a:RelationEP>
+          <a2a:RelationEP>
+            <a2a:PersonKeyRef>Person:45b445e4-284a-0a38-55fa-83afd473c07a</a2a:PersonKeyRef>
+            <a2a:EventKeyRef>Event1</a2a:EventKeyRef>
+            <a2a:RelationType>Moeder van de bruidegom</a2a:RelationType>
+          </a2a:RelationEP>
+          <a2a:RelationEP>
+            <a2a:PersonKeyRef>Person:41a0fc12-5ed9-2820-ed3d-a48e34ecb6f5</a2a:PersonKeyRef>
+            <a2a:EventKeyRef>Event1</a2a:EventKeyRef>
+            <a2a:RelationType>Bruid</a2a:RelationType>
+          </a2a:RelationEP>
+          <a2a:Source>
+            <a2a:SourcePlace>
+              <a2a:Place>Krimpen aan den IJssel</a2a:Place>
+            </a2a:SourcePlace>
+            <a2a:SourceIndexDate>
+              <a2a:From>1946-01-02</a2a:From>
+              <a2a:To>1946-01-02</a2a:To>
+            </a2a:SourceIndexDate>
+            <a2a:SourceDate>
+              <a2a:Year>1946</a2a:Year>
+              <a2a:Month>1</a2a:Month>
+              <a2a:Day>2</a2a:Day>
+            </a2a:SourceDate>
+            <a2a:SourceType>BS Huwelijk</a2a:SourceType>
+            <a2a:SourceReference>
+              <a2a:Place>Midden-Holland</a2a:Place>
+              <a2a:InstitutionName>Streekarchief Midden-Holland</a2a:InstitutionName>
+              <a2a:Archive>0865</a2a:Archive>
+              <a2a:Collection>Bron: Burgerlijke Stand, Deel: 59, Periode: 1946-1950</a2a:Collection>
+              <a2a:Book>BS Huwelijksregister</a2a:Book>
+              <a2a:RegistryNumber>59</a2a:RegistryNumber>
+              <a2a:DocumentNumber>1</a2a:DocumentNumber>
+            </a2a:SourceReference>
+            <a2a:SourceAvailableScans>
+              <a2a:Scan>
+                <a2a:OrderSequenceNumber>1</a2a:OrderSequenceNumber>
+                <a2a:Uri>https://images.memorix.nl/sahm/thumb/640x480/c22298f3-aaa7-3a8a-ceef-d794b28d6216.jpg</a2a:Uri>
+                <a2a:UriViewer>https://samh.nl/bronnen/genealogie/deeds/001cc13a-7159-028d-aaa6-d9c87110a8ad</a2a:UriViewer>
+                <a2a:UriPreview>https://images.memorix.nl/sahm/thumb/250x250/c22298f3-aaa7-3a8a-ceef-d794b28d6216.jpg</a2a:UriPreview>
+              </a2a:Scan>
+            </a2a:SourceAvailableScans>
+            <a2a:SourceLastChangeDate>2025-10-21</a2a:SourceLastChangeDate>
+            <a2a:SourceDigitalOriginal>https://samh.nl/bronnen/genealogie/deeds/001cc13a-7159-028d-aaa6-d9c87110a8ad</a2a:SourceDigitalOriginal>
+            <a2a:RecordGUID>{001cc13a-7159-028d-aaa6-d9c87110a8ad}</a2a:RecordGUID>
+            <a2a:SourceRemark Key="bron">
+              <a2a:Value>Burgerlijke Stand</a2a:Value>
+            </a2a:SourceRemark>
+            <a2a:SourceRemark Key="deel">
+              <a2a:Value>59</a2a:Value>
+            </a2a:SourceRemark>
+            <a2a:SourceRemark Key="register_periode">
+              <a2a:Value>1946-1950</a2a:Value>
+            </a2a:SourceRemark>
+          </a2a:Source>
+        </a2a:A2A>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>001e11eb-4322-c613-7341-f1c1a0db11df</identifier>
+        <datestamp>2025-12-17T09:22:45Z</datestamp>
+      </header>
+      <metadata>
+        <a2a:A2A xmlns:a2a="http://Mindbus.nl/A2A" Version="1.7">
+          <a2a:Person pid="Person:7516ad79-d3b3-f40a-1ff5-822a663ba062">
+            <a2a:PersonName>
+              <a2a:PersonNameFirstName>Jan Willem</a2a:PersonNameFirstName>
+              <a2a:PersonNameLastName>Slotboom</a2a:PersonNameLastName>
+            </a2a:PersonName>
+            <a2a:Gender>Onbekend</a2a:Gender>
+            <a2a:Age>
+              <a2a:PersonAgeLiteral/>
+            </a2a:Age>
+            <a2a:Profession>Fabrieksarbeider</a2a:Profession>
+            <a2a:PersonRemark Key="diversen">
+              <a2a:Value>De vader van de bruidegom woont elders.</a2a:Value>
+            </a2a:PersonRemark>
+          </a2a:Person>
+          <a2a:Person pid="Person:cc3004ee-d441-1cf5-d5f4-3cb725d4650b">
+            <a2a:PersonName>
+              <a2a:PersonNameFirstName>Leendert Arie</a2a:PersonNameFirstName>
+              <a2a:PersonNamePrefixLastName>van der</a2a:PersonNamePrefixLastName>
+              <a2a:PersonNameLastName>Velden</a2a:PersonNameLastName>
+            </a2a:PersonName>
+            <a2a:Gender>Onbekend</a2a:Gender>
+            <a2a:Age>
+              <a2a:PersonAgeLiteral/>
+            </a2a:Age>
+            <a2a:Profession/>
+          </a2a:Person>
+          <a2a:Person pid="Person:a76ebd16-ae3b-adb0-53f5-785b56722024">
+            <a2a:PersonName>
+              <a2a:PersonNameFirstName>Jan Cornelis</a2a:PersonNameFirstName>
+              <a2a:PersonNameLastName>Slotboom</a2a:PersonNameLastName>
+            </a2a:PersonName>
+            <a2a:Gender>Onbekend</a2a:Gender>
+            <a2a:Age>
+              <a2a:PersonAgeLiteral>27</a2a:PersonAgeLiteral>
+            </a2a:Age>
+            <a2a:BirthPlace>
+              <a2a:Place>Nieuw-Lekkerland</a2a:Place>
+            </a2a:BirthPlace>
+            <a2a:Profession>Timmerman</a2a:Profession>
+            <a2a:PersonRemark Key="diversen">
+              <a2a:Value>De bruidegom woont elders.</a2a:Value>
+            </a2a:PersonRemark>
+          </a2a:Person>
+          <a2a:Person pid="Person:82d6133b-4d32-edb0-b490-14f8a019864c">
+            <a2a:PersonName>
+              <a2a:PersonNameFirstName>Adriana</a2a:PersonNameFirstName>
+              <a2a:PersonNamePrefixLastName>van der</a2a:PersonNamePrefixLastName>
+              <a2a:PersonNameLastName>Velden</a2a:PersonNameLastName>
+            </a2a:PersonName>
+            <a2a:Gender>Onbekend</a2a:Gender>
+            <a2a:Age>
+              <a2a:PersonAgeLiteral>21</a2a:PersonAgeLiteral>
+            </a2a:Age>
+            <a2a:BirthPlace>
+              <a2a:Place>Krimpen aan de Lek</a2a:Place>
+            </a2a:BirthPlace>
+            <a2a:Profession/>
+          </a2a:Person>
+          <a2a:Person pid="Person:81ba8373-cd67-171d-4734-b2a47d5d93c4">
+            <a2a:PersonName>
+              <a2a:PersonNameFirstName>Sijgje</a2a:PersonNameFirstName>
+              <a2a:PersonNameLastName>Polderman De Jong</a2a:PersonNameLastName>
+            </a2a:PersonName>
+            <a2a:Gender>Onbekend</a2a:Gender>
+            <a2a:Age>
+              <a2a:PersonAgeLiteral/>
+            </a2a:Age>
+            <a2a:Profession/>
+          </a2a:Person>
+          <a2a:Person pid="Person:1a8823f4-4bed-bb0b-2c68-f92c84ab2a66">
+            <a2a:PersonName>
+              <a2a:PersonNameFirstName>Jannigje</a2a:PersonNameFirstName>
+              <a2a:PersonNameLastName>Kortlever</a2a:PersonNameLastName>
+            </a2a:PersonName>
+            <a2a:Gender>Onbekend</a2a:Gender>
+            <a2a:Age>
+              <a2a:PersonAgeLiteral/>
+            </a2a:Age>
+            <a2a:Profession/>
+            <a2a:PersonRemark Key="diversen">
+              <a2a:Value>De moeder van de bruidegom woont elders.</a2a:Value>
+            </a2a:PersonRemark>
+          </a2a:Person>
+          <a2a:Event eid="Event1">
+            <a2a:EventType>Huwelijk</a2a:EventType>
+            <a2a:EventDate>
+              <a2a:Year>1946</a2a:Year>
+              <a2a:Month>9</a2a:Month>
+              <a2a:Day>26</a2a:Day>
+            </a2a:EventDate>
+            <a2a:EventPlace>
+              <a2a:Place>Lekkerkerk</a2a:Place>
+            </a2a:EventPlace>
+          </a2a:Event>
+          <a2a:RelationEP>
+            <a2a:PersonKeyRef>Person:7516ad79-d3b3-f40a-1ff5-822a663ba062</a2a:PersonKeyRef>
+            <a2a:EventKeyRef>Event1</a2a:EventKeyRef>
+            <a2a:RelationType>Vader van de bruidegom</a2a:RelationType>
+          </a2a:RelationEP>
+          <a2a:RelationEP>
+            <a2a:PersonKeyRef>Person:cc3004ee-d441-1cf5-d5f4-3cb725d4650b</a2a:PersonKeyRef>
+            <a2a:EventKeyRef>Event1</a2a:EventKeyRef>
+            <a2a:RelationType>Vader van de bruid</a2a:RelationType>
+          </a2a:RelationEP>
+          <a2a:RelationEP>
+            <a2a:PersonKeyRef>Person:a76ebd16-ae3b-adb0-53f5-785b56722024</a2a:PersonKeyRef>
+            <a2a:EventKeyRef>Event1</a2a:EventKeyRef>
+            <a2a:RelationType>Bruidegom</a2a:RelationType>
+          </a2a:RelationEP>
+          <a2a:RelationEP>
+            <a2a:PersonKeyRef>Person:82d6133b-4d32-edb0-b490-14f8a019864c</a2a:PersonKeyRef>
+            <a2a:EventKeyRef>Event1</a2a:EventKeyRef>
+            <a2a:RelationType>Bruid</a2a:RelationType>
+          </a2a:RelationEP>
+          <a2a:RelationEP>
+            <a2a:PersonKeyRef>Person:81ba8373-cd67-171d-4734-b2a47d5d93c4</a2a:PersonKeyRef>
+            <a2a:EventKeyRef>Event1</a2a:EventKeyRef>
+            <a2a:RelationType>Moeder van de bruid</a2a:RelationType>
+          </a2a:RelationEP>
+          <a2a:RelationEP>
+            <a2a:PersonKeyRef>Person:1a8823f4-4bed-bb0b-2c68-f92c84ab2a66</a2a:PersonKeyRef>
+            <a2a:EventKeyRef>Event1</a2a:EventKeyRef>
+            <a2a:RelationType>Moeder van de bruidegom</a2a:RelationType>
+          </a2a:RelationEP>
+          <a2a:Source>
+            <a2a:SourcePlace>
+              <a2a:Place>Lekkerkerk</a2a:Place>
+            </a2a:SourcePlace>
+            <a2a:SourceIndexDate>
+              <a2a:From>1946-09-26</a2a:From>
+              <a2a:To>1946-09-26</a2a:To>
+            </a2a:SourceIndexDate>
+            <a2a:SourceDate>
+              <a2a:Year>1946</a2a:Year>
+              <a2a:Month>9</a2a:Month>
+              <a2a:Day>26</a2a:Day>
+            </a2a:SourceDate>
+            <a2a:SourceType>BS Huwelijk</a2a:SourceType>
+            <a2a:SourceReference>
+              <a2a:Place>Midden-Holland</a2a:Place>
+              <a2a:InstitutionName>Streekarchief Midden-Holland</a2a:InstitutionName>
+              <a2a:Archive>0962</a2a:Archive>
+              <a2a:Collection>Bron: Burgerlijke Stand, Deel: 48, Periode: 1941-1950</a2a:Collection>
+              <a2a:Book>BS Huwelijksregister</a2a:Book>
+              <a2a:RegistryNumber>48</a2a:RegistryNumber>
+              <a2a:DocumentNumber>44</a2a:DocumentNumber>
+            </a2a:SourceReference>
+            <a2a:SourceAvailableScans>
+              <a2a:Scan>
+                <a2a:OrderSequenceNumber>1</a2a:OrderSequenceNumber>
+                <a2a:Uri>https://images.memorix.nl/sahm/thumb/640x480/9768555f-d9e3-8b71-dd82-ff1875b944a5.jpg</a2a:Uri>
+                <a2a:UriViewer>https://samh.nl/bronnen/genealogie/deeds/001e11eb-4322-c613-7341-f1c1a0db11df</a2a:UriViewer>
+                <a2a:UriPreview>https://images.memorix.nl/sahm/thumb/250x250/9768555f-d9e3-8b71-dd82-ff1875b944a5.jpg</a2a:UriPreview>
+              </a2a:Scan>
+            </a2a:SourceAvailableScans>
+            <a2a:SourceLastChangeDate>2025-10-21</a2a:SourceLastChangeDate>
+            <a2a:SourceDigitalOriginal>https://samh.nl/bronnen/genealogie/deeds/001e11eb-4322-c613-7341-f1c1a0db11df</a2a:SourceDigitalOriginal>
+            <a2a:RecordGUID>{001e11eb-4322-c613-7341-f1c1a0db11df}</a2a:RecordGUID>
+            <a2a:SourceRemark Key="bron">
+              <a2a:Value>Burgerlijke Stand</a2a:Value>
+            </a2a:SourceRemark>
+            <a2a:SourceRemark Key="deel">
+              <a2a:Value>48</a2a:Value>
+            </a2a:SourceRemark>
+            <a2a:SourceRemark Key="register_periode">
+              <a2a:Value>1941-1950</a2a:Value>
+            </a2a:SourceRemark>
+          </a2a:Source>
+        </a2a:A2A>
+      </metadata>
+    </record>
+  </ListRecords>
+</OAI-PMH>

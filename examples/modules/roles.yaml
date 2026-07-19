@@ -1,0 +1,8 @@
+- target: "Kind"
+  match: https://terms.personsincontext.org/roles/575
+- target: "Overledene"
+  match: https://terms.personsincontext.org/roles/479
+- target: "Bruid"
+  match: https://terms.personsincontext.org/roles/574
+- target: "Bruidegom"
+  match: https://terms.personsincontext.org/roles/574

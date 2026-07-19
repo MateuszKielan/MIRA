@@ -1,0 +1,151 @@
+# Define namespaces 
+namespaces: namespaces.yaml
+
+# Define entities
+entities:
+  Person:  # Person entity that corresponds to Person Observation
+    selector: attribute
+    source_tag: Person
+    source_attr: pid
+    subject_template: "https://example.org/Person:{pid}"
+    rdf_type: "picom:PersonObservation"
+    link_to:
+      target: Source
+      predicate: "prov:hadPrimarySource"
+    properties: # Defined properties
+      first_name:
+        selector: data
+        source_tag: PersonNameFirstName
+        predicate: "sdo:givenName"
+        object_type: Literal
+        datatype: "xsd:string"
+      last_name:
+        selector: data
+        source_tag: PersonNameLastName
+        predicate: "sdo:familyName"
+        object_type: Literal
+        datatype: "xsd:string"
+      prefix_name:
+        selector: data
+        source_tag: PersonNamePrefixLastName
+        predicate: "sdo:surnamePrefix"
+        object_type: Literal
+        datatype: "xsd:string"
+      gender:
+        selector: data
+        source_tag: Gender
+        predicate: "sdo:gender"
+        lookup: genders.yaml  # This is an example of how to modularize
+      age:
+        selector: data
+        source_tag: PersonAgeLiteral
+        predicate: "picom:hasAge"
+        object_type: Literal
+        datatype: "xsd:string"
+      birth_place:
+        selector: data
+        source_tag: Place
+        predicate: "sdo:birthPlace"
+        object_type: Literal
+        datatype: "xsd:string"
+      birth_date:
+        selector: child
+        source_tag: BirthDate
+        predicate: "sdo:birthDate"
+        object_type: Literal
+        datatype: "xsd:date"
+        components:
+          - Year
+          - Month
+          - Day
+      profession:
+        selector: data
+        source_tag: Profession
+        predicate: "sdo:hasOccupation"
+        object_type: Literal
+        datatype: "xsd:string"
+      roles:
+        selector: related
+        via: RelationEP
+        match_key: PersonKeyRef
+        source_tag: RelationType
+        predicate: "picom:hasRole"
+        lookup: roles.yaml
+      infer_gender:
+        selector: related
+        via: RelationEP
+        match_key: PersonKeyRef
+        source_tag: RelationType
+        predicate: "sdo:gender"
+        lookup: gender_from_role.yaml
+      
+
+  Source: # Source entity that corresponds to the ArchiveComponent
+    source_tag: Source
+    selector: attribute
+    source_attr: RecordGUID
+    uri_template: "{base}/Source:{RecordGUID}"
+    rdf_type: "picom:ArchiveComponent"
+    properties:
+      source_reference:
+        selector: child
+        predicate: "sdo:name"
+        components:
+          - InstitiutionName
+          - Place2
+          - Collection
+          - Archive
+          - RegistryNumber
+          - Book
+          - DocumentNumber
+        object_type: Literal
+        datatype: "xsd:string"
+      from:
+        selector: data
+        source_tag: From
+        predicate: "sdo:dateCreated"
+        object_type: Literal
+        datatype: "xsd:string"
+      place:
+        selector: data
+        source_tag: Place
+        predicate: "sdo:locationCreated"
+        object_type: Literal
+        datatype: "xsd:string"
+      digital_original:
+        selector: data
+        source_tag: SourceDigitalOriginal
+        predicate: "sdo:url"
+        object_type: Literal
+        datatype: "xsd:string"
+
+rules:
+  spouse_inference:
+    description: "Bruidegom + Bruid in the same marriage record = spouse"
+    match:
+      - var: p1
+        type: "picom:PersonObservation"
+        properties:
+          "picom:hasRole": "picot:552"   # Bruidegom
+      - var: p2
+        type: "picom:PersonObservation"
+        properties:
+          "picom:hasRole": "picot:552"   # Bruid
+    where:
+      - distinct: [p1, p2]
+    emit:
+      - { s: p1, p: "sdo:spouse", o: p2 }
+      - { s: p2, p: "sdo:spouse", o: p1 }
+
+lookups:
+  test_lookups:   
+    - target: "Kind"
+      match: https://terms.personsincontext.org/roles/575
+    - target: "Overledene"
+      match: https://terms.personsincontext.org/roles/479
+    - target: "Bruid"
+      match: https://terms.personsincontext.org/roles/574
+    - target: "Bruidegom"
+      match: https://terms.personsincontext.org/roles/574
+
+

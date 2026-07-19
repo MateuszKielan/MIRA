@@ -1,0 +1,9 @@
+# Mira — XPML editor & runner UI
+flask>=3.0
+
+# Used by the bundled conversion pipeline (pipeline/)
+rdflib>=7.5.0
+oxrdflib
+pyyaml>=6.0.3
+termcolor
+requests

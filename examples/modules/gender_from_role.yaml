@@ -1,0 +1,36 @@
+
+- target: Bruid
+  match: "sdo:Female"
+
+- target: Bruidegom
+  match: "sdo:Male"
+
+- target: Moeder
+  match: "sdo:Female"
+
+- target: Vader
+  match: "sdo:Male"
+
+- target: Vader van de bruidegom
+  match: "sdo:Male"
+
+- target: Vader van de bruid 
+  match: "sdo:Male"
+
+- target: Moeder van de bruidegom
+  match: "sdo:Female"
+
+- target: Moeder van de bruid
+  match: "sdo:Female"
+
+- target: Echtgenote
+  match: "sdo:Female"
+
+- target: Echtgenoot
+  match: "sdo:Male"
+
+- target: Weduwe
+  match: "sdo:Female"
+
+- target: Weduwnaar
+  match: "sdo:Male"
